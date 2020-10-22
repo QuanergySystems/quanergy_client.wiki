@@ -1,6 +1,6 @@
 # Sensor SDK User Guide for Windows
 
-(/images/cover-win.png)
+(https://github.com/QuanergySystems/quanergy_client/wiki/images/cover-win.png)
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
@@ -93,7 +93,7 @@ Other materials such as data sheets and other user guides are available through:
 
   3.	Select the `quanergy_client` item, as shown in Figure 1.
 
- ![ ](/images/fig1-quanergy-repository.png)
+ ![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig1-quanergy-repository.png)
 **Figure 1. GitHub Quanergy Systems Private Repository**
 
  On the resulting *QuanergySystems/quanergy_client* page (Figure 2), you can see an upper list of *sample source* code packages and a lower list of OS-specific links to *Build Instructions*, which are associated with the latest release.
@@ -103,7 +103,7 @@ Other materials such as data sheets and other user guides are available through:
   * Click the *releases* heading to see notes for each release.<br>
   * Click the *branches* drop-down menu to access a specific release listed there.
 
- ![ ](/images/fig2-quanergy-client-source-code.png)
+ ![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig2-quanergy-client-source-code.png)
 **Figure 2. GitHub quanergy-client Source Code**
 
  4.	Determine which version you plan to use, and click its *Build Instructions* link (Figure 2):
@@ -154,10 +154,10 @@ Install them in the order above, as instructed below, then update the environmen
 
  * This subscription gives you access to the older versions. Click the *Download* button for the *Visual Studio Community 2015 with Update 3* (Figure 4).
 
-![ ](/images/fig3-visual-studio-version-dev-essentials.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig3-visual-studio-version-dev-essentials.png)
 **Figure 3. New: VS 2015 Select 2015 Version (top), Subscribe Dev Essentials (bottom)**
 
-![ ](/images/fig4-visual-studio-download.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig4-visual-studio-download.png)
 **Figure 4. New: VS 2015 Download**
 
  2.	Navigate to the computer’s Downloads folder where the `en_visual_studio_
@@ -175,7 +175,7 @@ community_2015_with_update_3_x86_x64_web_installer_8922963` file was saved, then
 
  4.	The *Visual Studio* window displays *Acquiring* and *Applying* visual timers (not shown). Click the *Launch* button when the process is complete (Figure 5 right).
 
-![ ](/images/fig5-visual-studio-install-details-launch.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig5-visual-studio-install-details-launch.png)
 **Figure 5. New: VS 2015 Destination, Installation, License/Privacy (left), Launch (right)**
 
  5.	A *Welcome* window appears. Sign in or sign up for an account, or proceed without signing in by clicking the *Not now, maybe later* link (Figure 6 left).
@@ -186,7 +186,7 @@ community_2015_with_update_3_x86_x64_web_installer_8922963` file was saved, then
 
  8.	Continue to the next section to install the CMake application.
 
- ![ ](/images/fig6-visual-studio-welcome-start.png)
+ ![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig6-visual-studio-welcome-start.png)
 **Figure 6. New: VS 2015 Welcome/Sign In (left), Setup/Start (right)**
 
 #### CMake Version 3.9.4
@@ -202,21 +202,21 @@ CMake Version 3.9.4 is an open-source, cross-platform suite of software tools fo
 
  4.	Read through the licensing terms if you wish, and when you’re done check the *I accept the terms...* checkbox (Figure 7 right) and click the *Next* button.
 
-![ ](/images/fig7-CMake-welcom-license-agreement.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig7-CMake-welcom-license-agreement.png)
 **Figure 7. New: CMake Welcome (left), License Agreement(right)**
 
  5.	From the list of installation options that appears, select the second option *Add CMake to the system PATH for all users*, check the *Create CMake Desktop Icon* checkbox, and click the *Next* button (Figure 8 left).
 
  6.	In the *Destination Folder* window that appears, confirm or update the path for where all CMake-generated files will be stored, and click the *Next* button (Figure 8 right).
 
-![ ](/images/fig8-CMake-system-path-destination-folder.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig8-CMake-system-path-destination-folder.png)
 **Figure 8. New: CMake System PATH (left), Destination Folder (right)**
 
  7.	In the *Ready to install CMake* window, click the *Install* button (Figure 9 left).
 
  8.	When the installation has completed, select the *Finish* button (Figure 9 right).
 
-![ ](/images/fig9-CMake-ready-install-finish.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig9-CMake-ready-install-finish.png)
 **Figure 9. New: Ready to Install CMake (left), Finish (right)**
 
  9. Continue to the next section to install the Windows SDK for Windows 8.1.
@@ -230,7 +230,7 @@ The Windows Software Development Kit (SDK) for Windows 8.1 contains headers, lib
 
  2.	On the web page, click the *Install and download* button (Figure 10).
 
- ![ ](/images/fig10-Windows-SDK-download.png)
+ ![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig10-Windows-SDK-download.png)
 **Figure 10. New: Windows SDK Download**
 
  3.	Navigate to the computer’s *Downloads* folder where the `sdksetup.exe` file has been saved, then double-click the file to launch it.
@@ -239,7 +239,7 @@ The Windows Software Development Kit (SDK) for Windows 8.1 contains headers, lib
 
  5.	In the *Join the Customer Experience Improvement Program (CEIP)* window that appears, make your selections as preferred, and click the *Next* button (Figure 11 right).
 
-![ ](/images/fig11-Windows-SDK-location-ceip.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig11-Windows-SDK-location-ceip.png)
 **Figure 11. New: Windows SDK Specify Location (left), CEIP (right)**
 
  6.	In the *License Agreement* window that appears, click the *Accept* button (Figure 12 left).
@@ -250,7 +250,7 @@ The Windows Software Development Kit (SDK) for Windows 8.1 contains headers, lib
 
  9.	Click the window’s *Close* button (not shown).
 
-![ ](/images/fig12-Windows-SDK-license-features-welcome.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig12-Windows-SDK-license-features-welcome.png)
 **Figure 12. New: Windows SDK License (left), Features (right), Welcome (bottom)**
 
  10.	Continue to the next section to install PCL 1.8.0.
@@ -263,7 +263,7 @@ The Windows Software Development Kit (SDK) for Windows 8.1 contains headers, lib
 
  2.	On the page that appears, scroll down until you reach the *Visual Studio 2015* section, as shown in Figure 13, and click the *CL 1.8.0 All-in-one Installer MSVC2015 x64* item.
 
-![ ](/images/fig13-PCL-all-in-one-selection.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig13-PCL-all-in-one-selection.png)
 **Figure 13. New: PCL 1.8.0 All In One Selection**
 
  3.	You may need to sign into a Microsoft account and set up a OneDrive account.
@@ -274,21 +274,21 @@ The Windows Software Development Kit (SDK) for Windows 8.1 contains headers, lib
 
  6.	Read the license agreement if you wish, then click the *I Agree* button (Figure 14 right).
 
-![ ](/images/fig14-PCL-welcome-license.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig14-PCL-welcome-license.png)
 **Figure 14. New: PCL 1.8.0 Welcome (left), License (right)**
 
  7.	From the list of installation options that appears, select the *Add PCL to the system PATH for all users* option, and click the *Next* button (Figure 15 left).
 
  8.	In the *Destination Folder* field that appears, confirm the automatically generated path, `C:\Program Files\PCL 1.8.0`, and click the *Next* button (Figure 15 right).
 
-![ ](/images/fig15-PCL-options-destination.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig15-PCL-options-destination.png)
 **Figure 15. New: PCL 1.8.0 Options (left), Destination (right)**
 
  9.	In the *Choose Start Menu Folder* window, confirm that the correct folder name is printed in the field, and click the *Next* button (Figure 16 left).
 
  10.	In the *Choose Components* window, confirm that the checkboxes for both *PCL* and *3rd Party Libraries* component features are checked, and click the *Install* button (Figure 16 right).
 
-![ ](/images/fig16-PCL-start-menu-features.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig16-PCL-start-menu-features.png)
 **Figure 16. New: PCL 1.8.0 Start Menu Folder (left), Features (right)**
 
  11.	An *Installing* window displays a visual timer.
@@ -299,12 +299,12 @@ The Windows Software Development Kit (SDK) for Windows 8.1 contains headers, lib
 
  14.	When the OpenNI “Completed...” message appears, click the *Finish* button (Figure 17 right) to resume to the PCL wizard.
 
-![ ](/images/fig17-OpenNI-destination-complete.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig17-OpenNI-destination-complete.png)
 **Figure 17. New: OpenNI Destination (left), Complete (right)**
 
  15.	When the PCL wizard’s “Completing...” message appears, click the *Finish* button (Figure 18) to close the installation wizard.
 
-![ ](/images/fig18-PCL-install-complete.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig18-PCL-install-complete.png)
 **Figure 18. New: PCL 1.8.0 Install Completion**
 
  16.	Skip to page 28 to update the environment variables.
@@ -334,7 +334,7 @@ Install them in the order above, as instructed below, then update the environmen
 
  * This subscription gives you access to the older versions. Click the *Download* button for the *Visual Studio Community 2013 with Update 5* (Figure 19).
 
-![ ](/images/fig19-visual-studio-2013-download.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig19-visual-studio-2013-download.png)
 **Figure 19. Old: VS 2013 Download**
 
  2.	Navigate to the computer’s *Downloads* folder where the `en_visual_studio_
@@ -350,12 +350,12 @@ community_2013_with_update_6_x86_6816332` file was saved, then double-click the 
 
  4.	The next *Visual Studio* window appears and recommends *Optional features to install* (Figure 20 right). Click the *Select All* checkbox (or select all items that make sense), then click the *Install* button.
 
-![ ](/images/fig20-visual-studio-2013-destination-license-privacy-features.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig20-visual-studio-2013-destination-license-privacy-features.png)
 **Figure 20. Old: VS 2013 Destination/License/Privacy (left), Features (right)**
 
  5.	The Visual Studio window displays Acquiring and Applying visual timers (Figure 21 left). Click the Launch button when the process is complete (Figure 21 right).
 
-![ ](/images/fig21-visual-studio-2013-acquire-apply-launch.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig21-visual-studio-2013-acquire-apply-launch.png)
 **Figure 21. Old: VS 2013 Acquiring/Applying (left), Launch (right)**
 
  6.	After a wait, a *Welcome* window appears. Sign in or sign up for an account, or proceed without signing in by clicking the *Not now, maybe later* link (Figure 22 left).
@@ -364,12 +364,12 @@ community_2013_with_update_6_x86_6816332` file was saved, then double-click the 
 
  8.	After making selections, click the *Start Visual Studio* button (Figure 22 right).
 
-![ ](/images/fig22-visual-studio-20130welcome-signin-setup-start.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig22-visual-studio-20130welcome-signin-setup-start.png)
 **Figure 22. Old: VS 2013 Welcome/Sign In (left), Setup/Start (right)**
 
  9.	The Visual Studio application opens with a *Start Page* window of relevant news links (Figure 23). Click the application window’s upper right X button to quit Visual Studio.
 
-![ ](/images/fig23-visual-studio-2013-start-page.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig23-visual-studio-2013-start-page.png)
 **Figure 23. Old: Visual Studio Start Page Tab**
 
 10.	Continue to the next section to install the CMake application.
@@ -391,12 +391,12 @@ The installation of *CMake Version 3.9.4* was previously explained. If you don�
 
  2.	On the homepage for that software, select a preferred language, then click the *Download* button, as shown in Figure 24.
 
-![ ](/images/fig24-visual-cplusplus-redist-packages.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig24-visual-cplusplus-redist-packages.png)
 **Figure 24. Old: Visual C++ Redist. Packages Home Page**
 
  3.	In the *Choose the download...* window that appears, select the *vcredist_x64.exe* option, and click the *Next* button (Figure 25).
 
-![ ](/images/fig25-visual-cplusplus-redist-request-download.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig25-visual-cplusplus-redist-request-download.png)
 **Figure 25. Old: Visual C++ Redist. Packages Request Download**
 
  4.	Navigate to the computer’s *Downloads* folder where the `vcredist_x64.exe` file has been saved, then click the file to launch it.
@@ -405,7 +405,7 @@ The installation of *CMake Version 3.9.4* was previously explained. If you don�
 
  6.	When installation is complete and the *Setup Successful* message appears, click the *Close* button (Figure 26 right).
 
-![ ](/images/fig26-visual-cplusplus-redist-terms-success.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig26-visual-cplusplus-redist-terms-success.png)
 **Figure 26. Old: Visual C++ Redist. Packages Terms/Conditions (left), Success (right)**
 
 #### PCL 1.8.0 All-In-One Installer MSVC2013 x64
@@ -416,7 +416,7 @@ The installation of *CMake Version 3.9.4* was previously explained. If you don�
 
  2.	On the page that appears, scroll down until you reach the *Visual Studio 2013* section, as shown in Figure 13, and click the *PCL 1.8.0 All-in-one Installer MSVC2013 x64* item.
 
-![ ](/images/fig27-PCL-180-all-in-one.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig27-PCL-180-all-in-one.png)
 **Figure 27. Old: PCL 1.8.0 All In One Selection**
 
  3.	You may need to sign into a Microsoft account and set up a OneDrive account.
@@ -431,16 +431,16 @@ The installation of *CMake Version 3.9.4* was previously explained. If you don�
 
 Set a few user variables and system variables. In Windows 7, for example:
 
- 1.	Click the Microsoft Start icon (/images/fig27-PCL-180-all-in-one.png) and right-click the *Computer* item to reveal the *Open* context menu (Figure 28).
+ 1.	Click the Microsoft Start icon (https://github.com/QuanergySystems/quanergy_client/wiki/images/fig27-PCL-180-all-in-one.png) and right-click the *Computer* item to reveal the *Open* context menu (Figure 28).
 
  2.	From the *Open* menu, select the *Properties* item (Figure 28).
 
-![ ](/images/fig28-Windows7-context-menu-properties.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig28-Windows7-context-menu-properties.png)
 **Figure 28. Windows 7 Context Menu for Properties**
 
  3.	In the *Control Panel Home* window that appears (Figure 29), select the *Advanced system settings* item.
 
-![ ](/images/fig29-windows7-control-panel.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig29-windows7-control-panel.png)
 **Figure 29. Windows 7 Control Panel Home**
 
  4.	In the *System Properties* window that appears (Figure 30 left):
@@ -457,7 +457,7 @@ Set a few user variables and system variables. In Windows 7, for example:
     *	In the *Variable value* field, type `C:\Program Files\PCL 1.8.0`<br>
     *	Click the *OK* button to apply the change and close the New User Variable window.
 
-![ ](/images/fig30-windows7-properties-environment-new-user.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig30-windows7-properties-environment-new-user.png)
 **Figure 30. Windows 7 System Properties (left) &gt; Environment (right) &gt; New User (bottom)**
 
  6.	In the *Environment Variables* window (Figure 31):
@@ -494,7 +494,7 @@ Set a few user variables and system variables. In Windows 7, for example:
 
  e.	Click the *OK* button in the *Environment Variables* window to close it.
 
-![ ](/images/fig31-windows7-system-variables-edit.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig31-windows7-system-variables-edit.png)
 **Figure 31. Windows 7 System Variables Section and Edit System Variable**
 
  7.	In the *System Properties* window (Figure 30 left), click the *OK* button to close it.
@@ -511,7 +511,7 @@ Now that prerequisites are complete, refer to Figure 32 and download the sensor 
 
  3.	In the dialog box that appears, select the *Download Zip* button.
 
-![ ](/images/fig32-git-quanergy-client-source-code.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig32-git-quanergy-client-source-code.png)
 **Figure 32. GitHub quanergy_client Source Code**
 
  4.	Navigate to the computer’s *Downloads* folder where the `quanergy_client-master` zip file has been saved.
@@ -530,7 +530,7 @@ Now that prerequisites are complete, refer to Figure 32 and download the sensor 
 
  8.	At the highlighted text, type a name for the empty folder, which must be called `Build` (Figure 33).
 
-![ ](/images/fig33-sdk-quanergy-client-build-path.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig33-sdk-quanergy-client-build-path.png)
 **Figure 33. SDK quanergy_client Build Path**
 
 ## 6.	Installing OpenNI and OpenNI2 Libraries
@@ -546,7 +546,7 @@ The OpenNI and OpenNI2 libraries are essential, and they should have already bee
 
  4.	In the *Destination Folder* window that appears, confirm the automatically generated path or change it, then click the *Install* button (Figure 34 left).
 
-![ ](/images/fig34-OpenNI-destination-folder-install-confirm.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig34-OpenNI-destination-folder-install-confirm.png)
 **Figure 34. OpenNI Destination Folder (left), Installation Confirmation Query (right)**
 
  5.	In the *Windows Security* window that pops up to confirm your intent to proceed, click the *Install* button (Figure 34 right).
@@ -558,7 +558,7 @@ The OpenNI and OpenNI2 libraries are essential, and they should have already bee
 
  7.	When the installation process is complete, the Completed the *OpenNI...* window appears. Click the *Finish* button (Figure 35).
 
-![ ](/images/fig35-OpenNI-complete-setup.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig35-OpenNI-complete-setup.png)
 **Figure 35. OpenNI Completing the Setup**
 
  8.	Repeat the above steps of this procedure to install the OpenNI2 library, substituting the following URL in Step 1 above. The Setup Wizard windows are nearly identical.
@@ -572,7 +572,7 @@ Configure CMake to convert cmake files into Visual Studio solutions, as follows.
 
 **NOTE:** CMake uses forward slashes in its filepaths.
 
- 1.	Open the CMake application from the Microsoft Start menu or by double-clicking the CMake icon (/images/icon-cmake-app.png)  installed on the dock.
+ 1.	Open the CMake application from the Microsoft Start menu or by double-clicking the CMake icon (https://github.com/QuanergySystems/quanergy_client/wiki/images/icon-cmake-app.png)  installed on the dock.
 
  2.	In the CMake window (Figure 36), set two specific directories:
 
@@ -584,7 +584,7 @@ Configure CMake to convert cmake files into Visual Studio solutions, as follows.
 
  * Click the *Configure* button.
 
- ![ ](/images/fig36-cmake-set-filepath-add-entries.png)
+ ![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig36-cmake-set-filepath-add-entries.png)
 **Figure 36. CMake Set Filepaths and Add Entries**
 
  3.	In the *CMake* window’s menu bar, click the *Add Entry* button (Figure 36).
@@ -599,7 +599,7 @@ Configure CMake to convert cmake files into Visual Studio solutions, as follows.
 
   5.	In the *CMake* window, click the *Configure* button (Figure 36).
 
-![ ](/images/fig37-cmake-add-cache-bool-type-path-type.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig37-cmake-add-cache-bool-type-path-type.png)
 **Figure 37. CMake Add Cache Entry Window with BOOL Type (left), PATH Type (right)**
 
 **Table 1. Variable Definitions for Boost Installation**
@@ -621,7 +621,7 @@ BOOST_INCLUDEDIR	| PATH	| C:/Program Files/PCL 1.8.0/3rdParty/Boost/include/boos
 
  * Click the *Finish* button (Figure 38) to apply the selections and close the window.
 
-![ ](/images/fig38-cmake-generator-window.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig38-cmake-generator-window.png)
 **Figure 38. CMake Specify the Generator Window**
 
  7.	Observe that the configuration takes place so that values and any warnings are updated and displayed in red in the lower section of the *CMake* window (Figure 39).
@@ -630,7 +630,7 @@ BOOST_INCLUDEDIR	| PATH	| C:/Program Files/PCL 1.8.0/3rdParty/Boost/include/boos
 
  9.	Click the X button in the upper right corner to quit *CMake*.
 
-![ ](/images/fig39-cmake-config-libraries.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig39-cmake-config-libraries.png)
 **Figure 39. CMake Configure Libraries**
 
 ## 8.	Preparing the Executable for Visualizing Data
@@ -643,17 +643,17 @@ In order to collect data, you need to have an All Build project open and running
 
  * Figure 40 calls out important GUI features of the application as it will look later in the process.
 
-![ ](/images/fig40-visual-studio-app-window-menu-bar.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig40-visual-studio-app-window-menu-bar.png)
 **Figure 40. Visual Studio Application Window (bottom) with Enlarged Menu Bar (top)**
 
  2.	In the upper left corner of the menu bar, click the *File* menu, hover over the menu’s *Open* item, and select the *Project/Solution...* item, as shown in Figure 41.
 
-![ ](/images/fig41-visual-studio-open-project-solution.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig41-visual-studio-open-project-solution.png)
 **Figure 41. Visual Studio Opening a Project/Solution**
 
  3.	In the *Open Project* window that appears (Figure 42), navigate to `C:\quanergy_client-master\Build\ALL_BUILD` and click the *Open* button.
 
-![ ](/images/fig42-visual-studio-open-all-build-project.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig42-visual-studio-open-all-build-project.png)
 **Figure 42. Visual Studio Opening the All Build Project**
 
  4.	The *Solution Explorer* window and *Properties* window (Figure 40) now populate the right side of the screen. If they do not appear:
@@ -670,10 +670,10 @@ In order to collect data, you need to have an All Build project open and running
 
  * If any errors are produced when building the Debug version of the visualizer, step through the code using the Debugger, and fix them before creating the Release version.
 
-![ ](/images/fig43-visual-studio-choose-all-build-project.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig43-visual-studio-choose-all-build-project.png)
 **Figure 43. Visual Studio Choose All Build Project**
 
-![ ](/images/fig44-visual-studio-visualizer-app-debug-release.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig44-visual-studio-visualizer-app-debug-release.png)
 **Figure 44. Visual Studio Visualizer Application in Debug (top), Release (bottom) Folders**
 
  6.	**For the Release Build.** On the menu bar:
@@ -686,7 +686,7 @@ In order to collect data, you need to have an All Build project open and running
 
  8.	Click the X button in the upper right corner to quit Visual Studio.
 
-![ ](/images/fig45-quanergy-client-master-build-folder.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig45-quanergy-client-master-build-folder.png)
 **Figure 45. Contents of quanergy_client-master Build Folder**
 
 ## 9.	Finding the Sensor’s IP Address
@@ -712,7 +712,7 @@ Instructions for making a sensor detectable to the host computer via a router, d
 
  3.	Then, if you prefer, you can connect the sensor directly to the computer through its network port. You will need to configure the network port and assign the computer a static IP address that is on the same gateway as the sensor’s static IP address, as explained in Appendix 1, which starts on page 51.
 
-![ ](/images/fig46-ping-command-confirm-connection.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig46-ping-command-confirm-connection.png)
 **Figure 46. Ping Command to Confirm Connection**
 
 ## 10.	Visualizing Data
@@ -731,7 +731,7 @@ The Visualizer application created in Visual Studio uses the quanergy_client to 
 
   An example of the command line is shown in Figure 47.
 
-![ ](/images/fig47-pcl-cloud-viewer-launch.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig47-pcl-cloud-viewer-launch.png)
 **Figure 47. PCL Cloud Viewer Launch**
 
  3.	After a brief delay of up to thirty seconds, verify that the data packets are displayed as a point cloud, which automatically appears in the PCL Cloud Viewer, as shown in Figure 48, for example.
@@ -740,14 +740,14 @@ The Visualizer application created in Visual Studio uses the quanergy_client to 
 
   **NOTE:** The PCL CloudViewer is only one way to visualize the data packets, and users may recall or record the data packets in different formats.
 
-![ ](/images/fig48-pcl-cloud-viewer-default-mouse-adjusted.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig48-pcl-cloud-viewer-default-mouse-adjusted.png)
 **Figure 48. PCL Cloud Viewer in Default (left) and Mouse-Adjusted (right) Views**
 
  5.	At the command line, press Control+C to stop all visualization processes.
 
   Clicking the X button in the upper right corner is another way to stop visualization, but it may also generate a notification, as shown in Figure 49. If necessary, click the *Close program* button to quit the application.
 
-![ ](/images/fig49-pcl-cloud-viewer-termination-notice.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig49-pcl-cloud-viewer-termination-notice.png)
 **Figure 49. PCL Cloud Viewer Termination Notification**
 
 ## 11.	Troubleshooting
@@ -806,7 +806,7 @@ Some questions that have been asked and answered about the SDK include the follo
 
 If you prefer to connect your sensor directly to the computer, instead of through a router, make sure you assign a static IP address to the sensor first (Figure 50), as explained in the “Managing the Sensor” section’s “Edit Network” instructions in the *M8 Sensor User Guide*, <https://quanergy.desk.com/customer/portal/articles/2687038>.
 
-![ ](/images/fig50-static-ip-window-sample-values.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig50-static-ip-window-sample-values.png)
 **Figure 50. Static IP Pop-Up Window with Good Sample Values**
 
 **NOTE:** It is possible to configure a DHCP server so that the sensor doesn’t need to have a static assignment, but that is not explained in this user guide.
@@ -835,7 +835,7 @@ You must then set up the computer’s network port as follows, referring to Figu
 
  6.	In the *Local Area Connection Properties* dialog box, select the *OK* button to close the box.
 
-![ ](/images/fig51-subnet-mask-gateway-sample-values.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/fig51-subnet-mask-gateway-sample-values.png)
 **Figure 51. Setting Subnet Mask and Gateway with Good Sample Values**
 
  7.	Open a command line interface, then execute the following command to confirm that there is communication between the host computer and the sensor.
@@ -872,4 +872,4 @@ value-added reseller/system integrator:
 contact them for support
 
 
-(/images/q-symbol-white-bg.png)
+(https://github.com/QuanergySystems/quanergy_client/wiki/images/q-symbol-white-bg.png)
