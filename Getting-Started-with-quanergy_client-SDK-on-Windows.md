@@ -1,4 +1,4 @@
-Getting Started with quanergy_client SDK on Windows
+# Getting Started with quanergy_client SDK on Windows
 
 Open-source Ubuntu<sup>&reg;</sup> is the operating system of choice for Quanergy products. However, the Quanergy LiDAR sensor system offers plenty of flexibility for setting up alternative computing environments for users who prefer a different platform.
 
