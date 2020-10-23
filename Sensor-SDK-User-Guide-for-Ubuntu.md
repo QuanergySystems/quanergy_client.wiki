@@ -564,32 +564,32 @@ Download the `quanergy_client_ros` source code, as follows:
 
    **A:** It may be more convenient to adjust the number of returns through the GUI discussed in the *M8 Sensor User Guide*, “Managing the Sensor **&gt;** Edit Settings **&gt;** Return Data Select” section, <https://quanergy.desk.com/customer/portal/articles/2687038>. However, the launch file that comes with the SDK includes a `return` argument, so you could just amend it to `return:=all` or substitute the preferred value `1`, `2`, or `3`. These return values are defined in the *M8 Sensor User Guide*, “Multiple Returns” section.
 
-   --------------
+--------------
 
-   ***Notices***
+***Notices***
 
-   Copyright &copy; 2018, Quanergy Systems, Inc. All rights reserved.
+Copyright &copy; 2018, Quanergy Systems, Inc. All rights reserved.
 
-   This document is protected by copyright law, whereby all rights established therein remain with Quanergy Systems, Inc. Reproduction of this document or parts of this document is only permissible within the limits of the legal determination of Copyright Law. Alteration or abridgment of the document is not permitted without the explicit written approval of Quanergy.
+This document is protected by copyright law, whereby all rights established therein remain with Quanergy Systems, Inc. Reproduction of this document or parts of this document is only permissible within the limits of the legal determination of Copyright Law. Alteration or abridgment of the document is not permitted without the explicit written approval of Quanergy.
 
-   The Quanergy logo is a trademark of Quanergy Systems, Inc. All other trademarks or registered trademarks are the property of their respective owners.
+The Quanergy logo is a trademark of Quanergy Systems, Inc. All other trademarks or registered trademarks are the property of their respective owners.
 
-   Specifications are subject to change without notice.
+Specifications are subject to change without notice.
 
-   ISO 9001:2008 Certified
+ISO 9001:2008 Certified
 
-   ***Contact***
+***Contact***
 
-   Quanergy Systems, Inc.<br>
-   482 Mercury Drive<br>
-   Sunnyvale, CA 94085-4706<br>
-   http://quanergy.com
+Quanergy Systems, Inc.<br>
+482 Mercury Drive<br>
+Sunnyvale, CA 94085-4706<br>
+http://quanergy.com
 
-   For purchases made directly from Quanergy contact: support@quanergy.com
+For purchases made directly from Quanergy contact: support@quanergy.com
 
-   For purchases from a third party such as
-   value-added reseller/system integrator:
-   contact them for support
+For purchases from a third party such as
+value-added reseller/system integrator:
+contact them for support
 
 
 ![ ](https://github.com/QuanergySystems/quanergy_client/wiki/guide_win/images/q-symbol-white-bg.png)
