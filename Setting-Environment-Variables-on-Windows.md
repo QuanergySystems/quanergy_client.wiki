@@ -1,4 +1,4 @@
-# Setting Environment Variables
+# Setting Environment Variables on Windows
 
 Set a few user variables and system variables. In Windows 7, for example:
 
