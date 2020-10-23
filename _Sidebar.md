@@ -30,4 +30,20 @@
 
 ## [Sensor SDK User Guide for Ubuntu](https://github.com/QuanergySystems/quanergy_client/wiki/Sensor-SDK-User-Guide-for-Ubuntu)
 
+### [Getting Started on Ubuntu](https://github.com/QuanergySystems/quanergy_client/wiki/Getting-Started-on-Ubuntu)
+
+### [Accessing the SDK Build Instructions for Ubuntu](https://github.com/QuanergySystems/quanergy_client/wiki/Accessing-the-SDK-Build-Instructions-for-Ubuntu)
+
+### [Setting Up the Network Port for Ubuntu](https://github.com/QuanergySystems/quanergy_client/wiki/Setting-Up-the-Network-Port-for-Ubuntu)
+
+### [Setting Up the DHCP Server for Ubuntu](https://github.com/QuanergySystems/quanergy_client/wiki/Setting-Up-the-DHCP-Server-for-Ubuntu)
+
+### [Checking Network Connectivity](https://github.com/QuanergySystems/quanergy_client/wiki/Checking-Network-Connectivity)
+
+### [Finding the Sensor’s IP Address for Ubuntu](https://github.com/QuanergySystems/quanergy_client/wiki/Finding-the-Sensors-IP-Address-for-Ubuntu)
+
+### [Downloading and Deploying the SDK](https://github.com/QuanergySystems/quanergy_client/wiki/Downloading-and-Deploying-the-SDK)
+
+### [Using the Code FAQ](https://github.com/QuanergySystems/quanergy_client/wiki/Using-the-Code-FAQ)
+
 ## [ROS Quick Start Reference Card](https://github.com/QuanergySystems/quanergy_client/wiki/ROS-Quick-Start-Reference-Card)
