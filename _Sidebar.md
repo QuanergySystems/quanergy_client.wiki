@@ -1,3 +1,5 @@
+# [Home](https://github.com/QuanergySystems/quanergy_client/wiki)
+
 ## [Sensor SDK User Guide for Windows](https://github.com/QuanergySystems/quanergy_client/wiki/Sensor-SDK-User-Guide-for-Windows)
 
 ### [Sensor SDK User Guide for Windows](https://github.com/QuanergySystems/quanergy_client/wiki/Sensor-SDK-User-Guide-for-Windows)
@@ -26,3 +28,6 @@
 
 ### [Appendix 1: Connecting Without a Router](https://github.com/QuanergySystems/quanergy_client/wiki/Connecting-Without-a-Router)
 
+## [Sensor SDK User Guide for Ubuntu](https://github.com/QuanergySystems/quanergy_client/wiki/Sensor-SDK-User-Guide-for-Ubuntu)
+
+## [ROS Quick Start Reference Card](https://github.com/QuanergySystems/quanergy_client/wiki/ROS-Quick-Start-Reference-Card)
