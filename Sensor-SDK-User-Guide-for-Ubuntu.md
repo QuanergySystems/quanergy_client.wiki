@@ -592,4 +592,4 @@ value-added reseller/system integrator:
 contact them for support
 
 
-![ ](https://github.com/QuanergySystems/quanergy_client/wiki/guide_win/images/q-symbol-white-bg.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/q-symbol-white-bg.png)
