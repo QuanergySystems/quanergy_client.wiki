@@ -5,8 +5,8 @@
 - [Sensor SDK User Guide for Ubuntu](#sensor-sdk-user-guide-for-ubuntu)
 	- [1.	Getting Started](#1-getting-started)
 		- [Required Functionality](#required-functionality)
-	- [Required Documents](#required-documents)
-	- [Conventions](#conventions)
+		- [Required Documents](#required-documents)
+		- [Conventions](#conventions)
 	- [2.	Accessing the SDK Build Instructions](#2-accessing-the-sdk-build-instructions)
 	- [3.	Setting Up the Network Port](#3-setting-up-the-network-port)
 		- [For MacBook Port Via VMware Fusion](#for-macbook-port-via-vmware-fusion)
@@ -22,6 +22,7 @@
 	- [8. Using the Code](#8-using-the-code)
 
 <!-- /TOC -->
+
 
 ------
 ## 1.	Getting Started
@@ -39,7 +40,7 @@ For complete functionality, the Quanergy software requires the Mac or PC host co
 
 Although Quanergy fully supports only Ubuntu, the LiDAR sensor is also compatible with any operating system that is capable of initiating a TCP connection with the sensor. In particular, the Windows 7 operating system can be a suitable environment when running the SDK provided by Quanergy. This setup is explained in the *Sensor SDK User Guide for Windows*. With such a non-Ubuntu environment, users can visualize a basic point cloud, but cannot immediately manipulate it beyond rotating and zooming. However, to manipulate the data in more significant ways, users are welcome to write their own software solutions.
 
-## Required Documents
+### Required Documents
 
 The latest versions of essential Quanergy user guides are downloadable through these links:
 
@@ -55,7 +56,7 @@ Other materials such as data sheets and other user guides are available through:
 
  * *Documents list —* <https://quanergy.desk.com/customer/portal/articles/2725667>
 
-## Conventions
+### Conventions
 
 In this user guide, we use the following conventions:
 
@@ -559,36 +560,36 @@ Download the `quanergy_client_ros` source code, as follows:
 
    **A:** LiDAR intensity is a unit less measure of the return strength of the laser. It is related to target reflectivity, among other things.
 
-  6. **Q:** Can we adjust the code to get ALL returns, or to get only one return?
+  6.	**Q:** Can we adjust the code to get ALL returns, or to get only one return?
 
    **A:** It may be more convenient to adjust the number of returns through the GUI discussed in the *M8 Sensor User Guide*, “Managing the Sensor **&gt;** Edit Settings **&gt;** Return Data Select” section, <https://quanergy.desk.com/customer/portal/articles/2687038>. However, the launch file that comes with the SDK includes a `return` argument, so you could just amend it to `return:=all` or substitute the preferred value `1`, `2`, or `3`. These return values are defined in the *M8 Sensor User Guide*, “Multiple Returns” section.
 
---------------
+   --------------
 
-***Notices***
+   ***Notices***
 
-Copyright &copy; 2018, Quanergy Systems, Inc. All rights reserved.
+   Copyright &copy; 2018, Quanergy Systems, Inc. All rights reserved.
 
-This document is protected by copyright law, whereby all rights established therein remain with Quanergy Systems, Inc. Reproduction of this document or parts of this document is only permissible within the limits of the legal determination of Copyright Law. Alteration or abridgment of the document is not permitted without the explicit written approval of Quanergy.
+   This document is protected by copyright law, whereby all rights established therein remain with Quanergy Systems, Inc. Reproduction of this document or parts of this document is only permissible within the limits of the legal determination of Copyright Law. Alteration or abridgment of the document is not permitted without the explicit written approval of Quanergy.
 
-The Quanergy logo is a trademark of Quanergy Systems, Inc. All other trademarks or registered trademarks are the property of their respective owners.
+   The Quanergy logo is a trademark of Quanergy Systems, Inc. All other trademarks or registered trademarks are the property of their respective owners.
 
-Specifications are subject to change without notice.
+   Specifications are subject to change without notice.
 
-ISO 9001:2008 Certified
+   ISO 9001:2008 Certified
 
-***Contact***
+   ***Contact***
 
-Quanergy Systems, Inc.<br>
-482 Mercury Drive<br>
-Sunnyvale, CA 94085-4706<br>
-http://quanergy.com
+   Quanergy Systems, Inc.<br>
+   482 Mercury Drive<br>
+   Sunnyvale, CA 94085-4706<br>
+   http://quanergy.com
 
-For purchases made directly from Quanergy contact: support@quanergy.com
+   For purchases made directly from Quanergy contact: support@quanergy.com
 
-For purchases from a third party such as
-value-added reseller/system integrator:
-contact them for support
+   For purchases from a third party such as
+   value-added reseller/system integrator:
+   contact them for support
 
 
-![ ](https://github.com/QuanergySystems/quanergy_client/wiki/images/q-symbol-white-bg.png)
+![ ](https://github.com/QuanergySystems/quanergy_client/wiki/guide_win/images/q-symbol-white-bg.png)
